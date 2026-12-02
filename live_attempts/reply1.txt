@@ -1,0 +1,17 @@
+```dafny
+{
+  m := a[0];
+  var i := 1;
+  while i < a.Length
+    invariant 1 <= i <= a.Length
+    invariant forall j :: 0 <= j < i ==> a[j] <= m
+    invariant exists j :: 0 <= j < i && a[j] == m
+    decreases a.Length - i
+  {
+    if a[i] > m {
+      m := a[i];
+    }
+    i := i + 1;
+  }
+}
+```

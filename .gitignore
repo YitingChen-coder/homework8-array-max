@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+.venv/
+attempts/
+replay.py
+offline_repair_log.txt
+run_instructions.txt
